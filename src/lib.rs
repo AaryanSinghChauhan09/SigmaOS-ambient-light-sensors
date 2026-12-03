@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-ambient-light-sensors: ambient light sensors component model.
 //!
 //! Real implementation: sensors, events, validation, deterministic storage.
