@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-ambient-light-sensors — IIO ALS reader CLI.
 //!
 //! Commands:
