@@ -19,22 +19,27 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-ambient-light-sensors <command>\n\
+const USAGE: &str = "usage: sigmaos-ambient-light-sensors <command>\n\
          \n\
          commands:\n\
          \x20 list\n\
          \x20 lux\n\
-         \x20 watch [INTERVAL_SECONDS]"
-    );
+         \x20 watch [INTERVAL_SECONDS]";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.is_empty() || args[0] == "-h" || args[0] == "--help" {
-        usage();
+        help();
     }
     let als = AmbientLight::new();
     match args[0].as_str() {
