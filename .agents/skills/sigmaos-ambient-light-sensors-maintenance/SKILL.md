@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ambient-light-sensors-maintenance
-description: Maintain SigmaOS-ambient-light-sensors (system): Ambient Light Sensors
+description: "Maintain SigmaOS-ambient-light-sensors (system): Ambient Light Sensors"
 ---
 
 # SigmaOS-ambient-light-sensors Maintenance & Parity Skill
