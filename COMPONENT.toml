@@ -7,7 +7,7 @@ description = "Ambient Light Sensors"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-ambient-light-sensors"]
 depends_on = []
 
 [maturity]
