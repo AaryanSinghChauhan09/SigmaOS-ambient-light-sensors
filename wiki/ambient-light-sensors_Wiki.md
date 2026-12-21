@@ -4,7 +4,7 @@ Ambient Light Sensors
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-ambient-light-sensors`
 - **Maturity:** Implemented
 - **Language:** rust
 
