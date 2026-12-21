@@ -4,7 +4,7 @@ Ambient Light Sensors
 
 ## Overview
 
-`SigmaOS-ambient-light-sensors` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-ambient-light-sensors` — Ambient Light Sensors. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
