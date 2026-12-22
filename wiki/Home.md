@@ -1,10 +1,10 @@
 # SigmaOS-ambient-light-sensors
 
-Ambient Light Sensors
+Real IIO ambient light sensor reader.
 
 ## Overview
 
-`SigmaOS-ambient-light-sensors` — Ambient Light Sensors. It follows the fleet-wide
+`SigmaOS-ambient-light-sensors` — Real IIO ambient light sensor reader.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

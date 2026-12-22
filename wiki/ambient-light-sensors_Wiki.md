@@ -1,6 +1,6 @@
 # SigmaOS-ambient-light-sensors Component Wiki
 
-Ambient Light Sensors
+Real IIO ambient light sensor reader.
 
 ## Component contract
 

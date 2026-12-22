@@ -3,7 +3,7 @@ name = "SigmaOS-ambient-light-sensors"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Ambient Light Sensors"
+description = "Real IIO ambient light sensor reader."
 upstream = []
 
 [contract]

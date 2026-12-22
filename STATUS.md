@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Ambient Light Sensors
+- **Description:** Real IIO ambient light sensor reader.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-ambient-light-sensors` · Version `0.1.0` · Kind `hardware` · Category `Hardware`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

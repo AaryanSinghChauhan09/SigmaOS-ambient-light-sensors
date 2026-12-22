@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-ambient-light-sensors
-- **Description:** Ambient Light Sensors
+- **Description:** Real IIO ambient light sensor reader.
 - **Implementation:** Rust — 3 source file(s), ~330 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

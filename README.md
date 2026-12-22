@@ -1,6 +1,6 @@
 # SigmaOS-ambient-light-sensors
 
-- **Description:** Ambient Light Sensors
+- **Description:** Real IIO ambient light sensor reader.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~320 non-empty LOC
 - **Tests:** `tests/` present
