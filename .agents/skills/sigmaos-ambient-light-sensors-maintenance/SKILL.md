@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-ambient-light-sensors` code, tests, m
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-ambient-light-sensors" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
